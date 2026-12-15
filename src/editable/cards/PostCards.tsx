@@ -258,7 +258,6 @@ export function ImageFirstCard({ post, href }: { post: SitePost; href: string })
           {getEditableTitle(post)}
         </h3>
         <div className="mt-3">
-          <StarRating rating={rating} reviews={reviews} />
         </div>
         {excerpt ? <p className="mt-3 line-clamp-2 text-sm leading-[1.7] text-[var(--sd-muted)]">{excerpt}</p> : null}
       </div>
@@ -367,7 +366,6 @@ export function ProfileAvatarCard({ post, href, role }: { post: SitePost; href: 
       <h3 className="mt-4 line-clamp-2 text-[15px] font-bold leading-snug text-[var(--sd-text)]">{getEditableTitle(post)}</h3>
       {role ? <p className="mt-1 text-[10px] font-bold uppercase tracking-[0.16em] text-[var(--sd-accent)]">{role}</p> : null}
       <div className="mt-3">
-        <StarRating rating={rating} reviews={reviews} />
       </div>
       {excerpt ? <p className="mt-3 line-clamp-3 text-[13px] leading-[1.65] text-[var(--sd-muted)]">{excerpt}</p> : null}
     </Link>

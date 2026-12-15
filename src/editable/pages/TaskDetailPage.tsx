@@ -29,7 +29,7 @@ import type { SitePost } from '@/lib/site-connector'
 import { EditableSiteShell } from '@/editable/shell/EditableSiteShell'
 import { editableDesignContract as dc } from '@/editable/layouts/design-contract'
 import { pagesContent } from '@/editable/content/pages.content'
-import { StarRating, getEditableRating } from '@/editable/cards/PostCards'
+import { getEditableRating } from '@/editable/cards/PostCards'
 
 export const revalidate = 3
 
@@ -559,7 +559,6 @@ function ProfileDetail({ post, related }: { post: SitePost; related: SitePost[] 
               <h1 className="text-2xl font-bold leading-snug tracking-[-0.025em] sm:text-3xl">{titleOf(post)}</h1>
               {role ? <p className="mt-1.5 text-[11px] font-bold uppercase tracking-[0.16em] text-[var(--sd-accent)]">{role}</p> : null}
               <div className="mt-3">
-                <StarRating rating={rating} reviews={reviews} />
               </div>
             </div>
             <div className="shrink-0">

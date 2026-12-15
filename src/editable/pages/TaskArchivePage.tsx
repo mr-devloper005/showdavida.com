@@ -395,9 +395,6 @@ function ListingArchiveCard({ post, href }: { post: SitePost; href: string }) {
           ) : null}
         </div>
         <h2 className="mt-3 line-clamp-2 text-[16px] font-bold leading-snug tracking-[-0.015em]">{getTitle(post)}</h2>
-        <p className="mt-2 text-[13px] font-medium text-[var(--sd-muted)]">
-          <span className="text-[var(--sd-star)]">★</span> {rating} · {reviews} reviews
-        </p>
         {summary ? <p className="mt-2 line-clamp-2 text-sm leading-[1.7] text-[var(--sd-muted)]">{summary}</p> : null}
         {phone || website ? (
           <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs font-medium text-[var(--sd-faint)]">
